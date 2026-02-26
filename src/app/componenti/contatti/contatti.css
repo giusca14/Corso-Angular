@@ -1,0 +1,77 @@
+.layout{
+    display: flex;
+    height: 100vh;
+    padding: 20px;
+    gap: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.lista{
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: rgba(255,255,255,0.65);
+    padding: 18px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(12px);
+}
+
+.contact-card{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 4px;
+    cursor: pointer;
+    border-radius: bacground0.2s ease;
+}
+
+.contact-card:hover{
+    background: var(--hover);
+    transform: translate(6px) scale(1.02);
+}
+
+.mini-avatar{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--secondary);
+}
+
+.nome{
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 0;
+}
+
+.dettaglio{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.status-dot{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+}
+
+.status-dot.online{
+    background-color: green;
+}
+
+.status-dot.offline{
+    background-color: grey;
+}
+
+
+.info{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}

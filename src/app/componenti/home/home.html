@@ -1,0 +1,35 @@
+<form [formGroup]="homeform" (ngSubmit)="onSubmit()">
+    <mat-form-field appearance="fill">
+      <mat-label>Nome</mat-label>
+      <input matInput type="text" name="nome" formControlName="nome">
+      <mat-icon matSuffix>sentiment_very_satisfied</mat-icon>
+    </mat-form-field>
+    @if(homeform.get('nome')?.invalid && homeform.get('nome')?.touched){
+      <p style="color: red;"> Inserisci il nome</p>
+    }
+
+    <mat-form-field appearance="fill">
+      <mat-label>Cognome</mat-label>
+      <input matInput type="text" name="cognome" formControlName="cognome">
+      <mat-icon matSuffix>sentiment_very_satisfied</mat-icon>
+    </mat-form-field>
+    @if(homeform.get('cognome')?.invalid && homeform.get('cognome')?.touched){
+      <p style="color: red;"> Inserisci il nome</p>
+    }
+
+    <mat-form-field appearance="fill">
+      <mat-label> Email </mat-label>
+      <input matInput type="text" name="email" formControlName="email">
+      <mat-icon matSuffix>sentiment_very_satisfied</mat-icon>
+    </mat-form-field>
+    @if(homeform.get('email')?.invalid && homeform.get('email')?.touched){
+      <p style="color: red;"> Inserisci un'email valida</p>
+    }
+    
+    <mat-form-field appearance="fill">
+      <mat-label>Colore</mat-label>
+      <input matInput type="text" formControlName="colore">
+      <mat-icon matSuffix>sentiment_very_satisfied</mat-icon>
+    </mat-form-field>
+    <button matButton="elevated" color="primary" type="submit" [disabled]="!homeform.valid">Invia</button>
+</form>

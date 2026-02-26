@@ -1,0 +1,41 @@
+@if (persona$ | async; as persona) {
+  <div class="detail-wrapper">
+    <mat-card class="detail-card">
+
+      <img
+        class="big-avatar"
+        [src]="persona.avatar"
+        alt="avatar">
+
+      <mat-card-title>
+        {{ persona.nome }} {{ persona.cognome }}
+      </mat-card-title>
+
+      <mat-card-content>
+        <p class="description">
+          {{persona.descrizione}}
+        </p>
+        <p>
+          <strong>email:</strong>
+          {{persona.email}}
+        </p>
+        <p>
+          <strong>Colore preferito:</strong>
+          <span [style.color]="persona.colore">
+            {{ persona.colore }}
+          </span>
+        </p>
+
+        <p>
+          <strong>Stato:</strong>
+          {{ persona.isOnline ? 'Online' : 'Offline' }}
+        </p>
+      </mat-card-content>
+
+    </mat-card>
+  </div>
+  <div class="actions">
+      <button matButton="elevated" color="warn" (click)="onDeletePersona(persona.id)">Elimina Utente</button>
+      <button matButton="elevated" color="primary" (click)="onPatchPersona()">Modifica Utente</button>
+  </div>
+}

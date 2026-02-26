@@ -1,0 +1,32 @@
+<h2>Rubrica</h2>
+
+<div class="layout">
+    <div class="lista">
+        @for (persona of persone$ | async; track persona.id) {
+        <mat-card 
+            class="contact-card" 
+            [routerLink]="['/contatti', persona.id]">
+            <img
+                class="mini-avatar"
+                [src]="persona.avatar"
+                alt="avatar">
+
+            <div class="info">
+              <span
+                class="status-dot"
+                [class.online]="persona.isOnline"
+                [class.offline]="!persona.isOnline">
+              </span>  
+
+              <span class = "nome">
+              {{ persona.nome }} {{ persona.cognome }}
+              </span>
+            </div>
+        </mat-card>
+      }
+    </div>
+    <div class = "dettaglio">
+        <router-outlet></router-outlet>
+    </div>
+</div>
+

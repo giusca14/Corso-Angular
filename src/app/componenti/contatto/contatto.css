@@ -1,0 +1,34 @@
+.detail-wrapper{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.detail-card{
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 28px;
+    margin-top: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(14px);
+    text-align: center;
+}
+
+.big-avatar{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 20px auto;
+    border: 4px solid var(--primary);
+    box-shadow: 0 0 18px rgba(255, 107, 129, 0.5);
+}
+
+.actions{
+    justify-content: center;
+    display: flex;
+    gap: 12px;
+}

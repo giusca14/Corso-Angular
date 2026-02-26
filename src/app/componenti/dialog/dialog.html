@@ -1,0 +1,37 @@
+<h2>Modifica Contatto</h2>
+
+<div class="dialog">
+    <form [formGroup]="form">
+
+    <mat-form-field appearance="outline">
+        <mat-label>Nome</mat-label>
+        <input matInput formControlName="nome">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+        <mat-label>Cognome</mat-label>
+        <input matInput formControlName="cognome">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+        <mat-label>Email</mat-label>
+        <input matInput formControlName="email">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+        <mat-label>Colore</mat-label>
+        <input matInput formControlName="colore">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+        <mat-label>Descrizione</mat-label>
+        <textarea matInput formControlName="descrizione"></textarea>
+    </mat-form-field>
+
+    <div style="margin-top: 20px; display: flex; gap: 10px;">
+        <button mat-raised-button color="primary" (click)="salva()">Salva</button>
+        <button mat-raised-button color="warn" (click)="annulla()">Annulla</button>
+    </div>
+
+    </form>
+</div>
